@@ -1,8 +1,13 @@
 # Numerical Methods Laboratory
 
+[![CI](https://github.com/TahaZirizer/numerical-methods-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/TahaZirizer/numerical-methods-lab/actions/workflows/ci.yml)
+
 A small, reproducible scientific-computing project for implementing and analysing classical numerical algorithms. The emphasis is on **numerical accuracy, convergence behaviour, floating-point effects, and transparent computational measurements**.
 
 The project is designed as an educational laboratory: implementations are intentionally readable, experiments are reproducible, and known limitations are documented.
+
+
+**▶ Live app:** https://numerical-methods-lab.streamlit.app/
 
 ## Contents
 
